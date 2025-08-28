@@ -1,10 +1,6 @@
 ﻿using AutoMapper;
 using Cadastro.Domain.Entities;
 using Cadastro.ViewModels;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 
 namespace Cadastro.Infrastructure.Web
 {
@@ -12,8 +8,17 @@ namespace Cadastro.Infrastructure.Web
     {
         public AutoMapping()
         {
-            CreateMap<Client, ClientViewModel>();
-            CreateMap<ClientViewModel, Client>();
+            // Mapeamento de Client (ida e volta) - Perfeito
+            CreateMap<Client, ClientViewModel>().ReverseMap();
+
+            // Mapeamento de Product para a TELA (ViewModel)
+            CreateMap<Product, ProductViewModel>()
+                .ForMember(dest => dest.ClientName, opt => opt.MapFrom(src => src.Client != null ? $"{src.Client.Name} {src.Client.LastName}" : ""));
+
+            // Mapeamento da TELA (ViewModel) para Product (banco de dados)
+            // Esta é a correção crucial.
+            CreateMap<ProductViewModel, Product>()
+                .ForMember(dest => dest.Client, opt => opt.Ignore()); // IGNORA o objeto Client
         }
     }
 }

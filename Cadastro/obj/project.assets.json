@@ -10346,27 +10346,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\afonso.nogueira\\.nuget\\packages\\": {}
+    "C:\\Users\\crisl\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\Cadastro\\Cadastro.csproj",
+      "projectUniqueName": "C:\\Users\\crisl\\Desktop\\CODiging\\Teste Técnico\\Target Work\\Enviar\\Teste\\Cadastro\\Cadastro.csproj",
       "projectName": "Cadastro",
-      "projectPath": "D:\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\Cadastro\\Cadastro.csproj",
-      "packagesPath": "C:\\Users\\afonso.nogueira\\.nuget\\packages\\",
-      "outputPath": "D:\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\TW_NetCoreCadastro_Remote_OrigN1_Net6\\Cadastro\\obj\\",
+      "projectPath": "C:\\Users\\crisl\\Desktop\\CODiging\\Teste Técnico\\Target Work\\Enviar\\Teste\\Cadastro\\Cadastro.csproj",
+      "packagesPath": "C:\\Users\\crisl\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\crisl\\Desktop\\CODiging\\Teste Técnico\\Target Work\\Enviar\\Teste\\Cadastro\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\afonso.nogueira\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\crisl\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net6.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\sdk\\7.0.302\\Sdks\\Microsoft.NET.Sdk.Web\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -10379,7 +10376,13 @@
         "warnAsError": [
           "NU1605"
         ]
-      }
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net6.0": {
@@ -10431,7 +10434,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.302\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
       }
     }
   }
