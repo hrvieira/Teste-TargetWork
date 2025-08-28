@@ -19,9 +19,10 @@ namespace Cadastro.ViewModels
         public bool Available { get; set; }
 
         [Required(ErrorMessage = "ID do Cliente é obrigatório.")]
-        [Display(Name = "Cliente")]
+        [Display(Name = "ID do Cliente")]
         public int ClientId { get; set; }
 
+        [Display(Name = "Cliente")]
         public string ClientName { get; set; }
 
         public IEnumerable<SelectListItem> Clients { get; set; }
